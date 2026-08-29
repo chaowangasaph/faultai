@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faultai"
+version = "0.1.0"
+description = "YOLO vision detection + RAG knowledge retrieval + LLM diagnosis for industrial equipment"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "faultai contributors" }]
+keywords = ["yolo", "rag", "llm", "streamlit", "industrial-inspection", "computer-vision"]
+dependencies = [
+    "streamlit",
+    "torch",
+    "transformers",
+    "sentence-transformers",
+    "ultralytics",
+    "pillow",
+    "numpy",
+    "requests",
+    "openai",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

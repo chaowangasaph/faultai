@@ -1,0 +1,18 @@
+[
+  {
+    "fault_type": "broken insulator",
+    "content": "Insulator breakage is usually caused by mechanical stress or aging. Replace it as soon as possible and check whether the fittings are loose. Risk level: high"
+  },
+  {
+    "fault_type": "flashover damage",
+    "content": "Flashover is usually caused by contamination or humidity. Check the insulation level and add protective measures. Risk level: high"
+  },
+  {
+    "fault_type": "bird nest",
+    "content": "A bird nest on equipment can cause rust, short circuit, or discharge. Clean it promptly and install bird repellent devices. Risk level: medium"
+  },
+  {
+    "fault_type": "flashover damage",
+    "content": "Flashover discharge is usually triggered by heavy surface contamination in humid air (dense fog, drizzle). Maintenance recommendation: clean surface contamination and spray RTV anti-flashover coating on the insulator surface. Risk level: medium"
+  }
+]

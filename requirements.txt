@@ -1,0 +1,9 @@
+streamlit
+torch
+transformers
+sentence-transformers
+ultralytics
+pillow
+numpy
+requests
+openai
